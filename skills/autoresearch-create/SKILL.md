@@ -61,7 +61,7 @@ This is the heart of the session. A fresh agent with no context should be able t
 <What must NOT be touched.>
 
 ## Constraints
-<Hard rules: tests must pass, no new deps, etc.>
+<Hard rules: tests must pass, no new deps, etc. Always: the output the user needs stays unchanged; a gain from dropping or deferring that work is a discard.>
 
 ## What's Been Tried
 <Update this section as experiments accumulate. Note key wins, dead ends,
