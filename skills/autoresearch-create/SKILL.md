@@ -138,6 +138,7 @@ pnpm typecheck 2>&1 | grep -i error || true
 
 **LOOP FOREVER.** Never ask "should I continue?" — the user expects autonomous work.
 
+- **Aim for a multiple, not a percent.** Assume an expert already found a several-fold gain here and you have to find it (Tobi Lutke's prompt: "my cracked engineering friend says there's a 10x runtime improvement and I can't find it"). Before tuning constants, look for the structural win: work that needn't exist, happen now, happen here, or happen per request.
 - **Primary metric is king.** Improved → `keep`. Worse/equal → `discard`. Secondary metrics rarely affect this.
 - **Annotate every run with `asi`.** Record what you learned — not what you did. What would help the next iteration or a fresh agent resuming this session?
 - **Watch the confidence score.** After 3+ runs, `log_experiment` reports a confidence score (best improvement as a multiple of the session noise floor). ≥2.0× means the improvement is likely real. <1.0× means it's within noise — consider re-running to confirm before keeping. The score is advisory — it never auto-discards.
